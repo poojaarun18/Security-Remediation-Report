@@ -1,0 +1,59 @@
+
+SECURITY REMEDIATION MEMO
+Security Analyst Internship - Task 04
+
+1. PROJECT OVERVIEW
+
+This project analyzes a synthetic security event dataset
+and recommends defensive remediation actions.
+
+2. DATASET SUMMARY
+
+Total events: 24
+High severity: 10
+Medium severity: 4
+Low severity: 10
+
+3. PRIORITY CLASSIFICATION
+
+P1 - High:
+Investigate high-severity events first.
+Review authentication, access and configuration logs.
+
+P2 - Medium:
+Review service configurations and access permissions.
+
+P3 - Low:
+Monitor events and verify existing controls.
+
+4. REMEDIATION ACTIONS
+
+Review every high-priority event.
+Check access control policies.
+Review authentication records.
+Verify configuration changes against approved baselines.
+Document corrective actions.
+
+5. RETEST EVIDENCE
+
+Retest the affected security controls.
+Maintain timestamped logs.
+Record test results and reviewer details.
+Confirm that the expected control state is achieved.
+
+6. VALIDATION
+
+Three validation cases were executed.
+See validation-evidence.csv for expected results,
+observed results and supporting evidence.
+
+7. LIMITATIONS
+
+This is a synthetic practice project.
+The records do not independently prove compromise.
+No production systems or real accounts were accessed.
+
+8. CONCLUSION
+
+The project demonstrates security event analysis,
+remediation prioritization and validation evidence.

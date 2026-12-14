@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid dataset,Validation successful,PASS,Records checked: 24
+T02,Missing or empty input,Reject empty dataset,Input dataset is empty,PASS,Empty DataFrame tested
+T03,Constraint violation,Reject unsupported severity,Invalid severity value,PASS,Severity changed to critical for testing
